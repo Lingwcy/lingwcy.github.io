@@ -2,36 +2,92 @@
 title: "About"
 description: "A bit about me and this blog."
 ---
+Hello! Nice to meet you. I'm Chongyang Wang (known online as lingwcy). As a frontend engineer, my current research focuses on harness infrastructure and system reliability, with a specialization in Durable Agent Runtimes, State Management, and Context Engineering. I am actively working with PI v2.0 and LangGraph, and I always welcome opportunities to connect and exchange knowledge. Outside of tech, I’m a passionate Minecraft and run a server that’s been active for over two years—feel free to check it out [here](https://wiki.miaotown.cc)!
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+## Experience
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+<div class="my-6 flex flex-col gap-6">
+  <div class="flex items-start gap-4">
+    <div class="mt-0.5 flex size-12 shrink-0 items-center justify-center">
+      <img src="/images/negentropy-logo.png" alt="Negentropy Flow Technology logo" class="size-11 object-contain !m-0 !border-0" />
+    </div>
+    <div class="flex-1 space-y-1">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-semibold text-foreground">Negentropy Flow Technology</span>
+        <span class="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" />
+            <path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h16" />
+          </svg>
+          Apr 2026 – Present
+        </span>
+      </div>
+      <div class="text-sm text-foreground/80">Agent & Frontend Developer</div>
+    </div>
+  </div>
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+  <div class="flex items-start gap-4">
+    <div class="mt-0.5 flex size-12 shrink-0 items-center justify-center">
+      <img src="/images/alibaba-logo.svg" alt="Taobao and Tmall Group, Alibaba logo" class="size-11 object-contain !m-0 !border-0" />
+    </div>
+    <div class="flex-1 space-y-1">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-semibold text-foreground">Taobao and Tmall Group, Alibaba</span>
+        <span class="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" />
+            <path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h16" />
+          </svg>
+          Sep 2025 – Nov 2025
+        </span>
+      </div>
+      <div class="text-sm text-foreground/80">Frontend Engineer Intern — User Interaction & IP Co-branding</div>
+    </div>
+  </div>
+</div>
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+## Education
 
-## Features
+<div class="my-6 flex flex-col gap-6">
+  <div class="flex items-start gap-4">
+    <div class="mt-0.5 flex size-12 shrink-0 items-center justify-center">
+      <img src="/images/swun-logo.png" alt="Southwest Minzu University logo" class="size-11 object-contain !m-0 !border-0" />
+    </div>
+    <div class="flex-1 space-y-1">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-semibold text-foreground">Southwest Minzu University</span>
+        <span class="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" />
+            <path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h16" />
+          </svg>
+          2024 – 2026
+        </span>
+      </div>
+      <div class="text-sm text-foreground/80">Master of Engineering in Agricultural Engineering and Information Technology</div>
+    </div>
+  </div>
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
-
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
-
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+  <div class="flex items-start gap-4">
+    <div class="mt-0.5 flex size-12 shrink-0 items-center justify-center">
+      <img src="/images/wust-city-college-logo.png" alt="Wuhan University of Science and Technology City College logo" class="size-11 object-contain !m-0 !border-0" />
+    </div>
+    <div class="flex-1 space-y-1">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-semibold text-foreground">City College of Wuhan University of Science and Technology</span>
+        <span class="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" />
+            <path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h16" />
+          </svg>
+          2020 – 2024
+        </span>
+      </div>
+      <div class="text-sm text-foreground/80">Bachelor of Management in Information Management and Information Systems</div>
+    </div>
+  </div>
+</div>
